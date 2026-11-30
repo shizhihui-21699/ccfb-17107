@@ -1,0 +1,13 @@
+/Users/shizhihui/ccfb/runs/17107/workspace/src/BidCollusionDetector.Core/obj/Debug/net11.0/BidCollusionDetector.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shizhihui/ccfb/runs/17107/workspace/src/BidCollusionDetector.Core/obj/Debug/net11.0/BidCollusionDetector.Core.AssemblyInfoInputs.cache
+/Users/shizhihui/ccfb/runs/17107/workspace/src/BidCollusionDetector.Core/obj/Debug/net11.0/BidCollusionDetector.Core.AssemblyInfo.cs
+/Users/shizhihui/ccfb/runs/17107/workspace/src/BidCollusionDetector.Core/obj/Debug/net11.0/BidCollusionDetector.Core.csproj.CoreCompileInputs.cache
+/Users/shizhihui/ccfb/runs/17107/workspace/src/BidCollusionDetector.Core/obj/Debug/net11.0/BidCollusionDetector.Core.sourcelink.json
+/Users/shizhihui/ccfb/runs/17107/workspace/src/BidCollusionDetector.Core/bin/Debug/net11.0/BidCollusionDetector.Core.deps.json
+/Users/shizhihui/ccfb/runs/17107/workspace/src/BidCollusionDetector.Core/bin/Debug/net11.0/BidCollusionDetector.Core.dll
+/Users/shizhihui/ccfb/runs/17107/workspace/src/BidCollusionDetector.Core/bin/Debug/net11.0/BidCollusionDetector.Core.pdb
+/Users/shizhihui/ccfb/runs/17107/workspace/src/BidCollusionDetector.Core/obj/Debug/net11.0/BidCollusionDetector.Core.dll
+/Users/shizhihui/ccfb/runs/17107/workspace/src/BidCollusionDetector.Core/obj/Debug/net11.0/refint/BidCollusionDetector.Core.dll
+/Users/shizhihui/ccfb/runs/17107/workspace/src/BidCollusionDetector.Core/obj/Debug/net11.0/BidCollusionDetector.Core.pdb
+/Users/shizhihui/ccfb/runs/17107/workspace/src/BidCollusionDetector.Core/obj/Debug/net11.0/ref/BidCollusionDetector.Core.dll
+/Users/shizhihui/ccfb/runs/17107/workspace/src/BidCollusionDetector.Core/obj/Debug/net11.0/BidCollu.B263551A.Up2Date
